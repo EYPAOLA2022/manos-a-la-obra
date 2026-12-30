@@ -1,0 +1,53 @@
+export function Logo({ size = 42 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 240 240" aria-hidden="true">
+      <rect width="240" height="240" rx="48" fill="#26282c" />
+      <path d="M48 176V98L84 58L120 98L156 58L192 98V176" fill="none" stroke="#E65416" strokeWidth="20" />
+      <rect x="40" y="186" width="160" height="12" fill="#D8D6C9" />
+      <rect x="104" y="132" width="32" height="44" fill="#D8D6C9" />
+      <circle cx="156" cy="58" r="7" fill="#ffd2b8" />
+    </svg>
+  );
+}
+
+export function WhatsAppIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z" />
+    </svg>
+  );
+}
+
+export function Check({ dark = false }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r={dark ? 10 : 11} fill="#E65416" />
+      <path d="M7 12.5l3 3 7-7" fill="none" stroke={dark ? '#1f2023' : '#fff'} strokeWidth="2.5" />
+    </svg>
+  );
+}
+
+export function Pin() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+    </svg>
+  );
+}
+
+export function ServiceIcon({ name }) {
+  switch (name) {
+    case 'marco':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="3" width="22" height="34" rx="2" fill="#E65416" /><rect x="13" y="7" width="14" height="30" fill="#c98a5e" /><circle cx="24" cy="22" r="2" fill="#E65416" /></svg>);
+    case 'ventana':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="7" width="32" height="26" rx="2" fill="#E65416" /><rect x="8" y="11" width="24" height="18" fill="#9fd0e6" /><path d="M20 11V29M8 20H32" stroke="#E65416" strokeWidth="2.5" /></svg>);
+    case 'soldar':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35V12M35 35V12M5 15H35M5 26H35M13 15V35M21 15V35M29 15V35" stroke="#2f3238" strokeWidth="2.8" fill="none" /><g stroke="#E65416" strokeWidth="2.4" strokeLinecap="round"><path d="M21 26l-6-6M21 26l7-5M21 26l-1-8" /></g></svg>);
+    case 'arreglo':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 31l13-13" stroke="#E65416" strokeWidth="5" strokeLinecap="round" /><circle cx="26" cy="14" r="7.5" fill="none" stroke="#E65416" strokeWidth="4" /><circle cx="26" cy="14" r="2.5" fill="#E65416" /></svg>);
+    case 'poda':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="20" width="4" height="17" fill="#6f4a2d" /><circle cx="20" cy="16" r="12" fill="#4f8a3c" /><circle cx="15" cy="12" r="5" fill="#6aa94f" /></svg>);
+    default:
+      return null;
+  }
+}
