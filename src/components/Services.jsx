@@ -1,12 +1,20 @@
 import { servicios } from '../data.js';
-import { ServiceIcon } from './Icons.jsx';
+import { HORARIO } from '../config.js';
+import { ServiceIcon, LineIcon } from './Icons.jsx';
 
+// Franja naranja con datos de confianza, debajo del inicio
 export function Strip() {
+  const datos = [
+    HORARIO && { icono: 'reloj', texto: HORARIO },
+    { icono: 'casa', texto: 'A domicilio en Bogotá y Cundinamarca' },
+    { icono: 'chat', texto: 'Cotiza por WhatsApp con una foto' },
+    { icono: 'escudo', texto: 'Garantía en cada trabajo' },
+  ].filter(Boolean);
   return (
     <div className="strip">
       <div className="wrap">
-        {servicios.map((s) => (
-          <span key={s.titulo}><ServiceIcon name={s.icono} />{s.titulo}</span>
+        {datos.map((d) => (
+          <span key={d.icono}><LineIcon name={d.icono} />{d.texto}</span>
         ))}
       </div>
     </div>

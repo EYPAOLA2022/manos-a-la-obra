@@ -35,6 +35,23 @@ export function Pin() {
   );
 }
 
+// Íconos de línea para la franja naranja (toman el color del texto)
+export function LineIcon({ name }) {
+  const p = { fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round' };
+  switch (name) {
+    case 'reloj':
+      return (<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" {...p} /><path d="M12 7v5l3 2" {...p} /></svg>);
+    case 'casa':
+      return (<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6" {...p} /></svg>);
+    case 'chat':
+      return (<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4Z" {...p} /><path d="M8 10h8M8 13h5" {...p} /></svg>);
+    case 'escudo':
+      return (<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6Z" {...p} /><path d="M8.5 12l2.5 2.5 4.5-5" {...p} /></svg>);
+    default:
+      return null;
+  }
+}
+
 export function ServiceIcon({ name }) {
   switch (name) {
     case 'marco':

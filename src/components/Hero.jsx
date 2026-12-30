@@ -11,7 +11,7 @@ export default function Hero() {
           <h1>Marcos, soldadura y arreglos para tu casa, bien hechos y con garantía</h1>
           <p className="lead">
             Puertas, ventanas, rejas, portones, arreglos varios y poda. Un solo maestro de confianza
-            para lo que tu casa necesita, de {NOMBRE}.
+            para todo lo que tu casa necesita.
           </p>
           <div className="acts">
             <a className="btn wa" href={waUrl(MENSAJE_WA)} target="_blank" rel="noopener noreferrer">

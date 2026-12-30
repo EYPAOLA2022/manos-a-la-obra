@@ -32,27 +32,35 @@ export const categorias = [
   { id: 'mallas', nombre: 'Mallas y cercas' },
 ];
 
-// Las fotos están en public/fotos. Para agregar una, ponla ahí y añade una línea.
-export const fotos = [
-  { cat: 'soldadura', archivo: 'porton-fabricacion', texto: 'Portón metálico en fabricación' },
-  { cat: 'cubiertas', archivo: 'cubierta-1', texto: 'Impermeabilización junto al muro, en proceso' },
-  { cat: 'cubiertas', archivo: 'video-1', texto: 'Impermeabilización junto al muro, terminada' },
-  { cat: 'obra', archivo: 'desague-antes', texto: 'Reductor de velocidad: demolición' },
-  { cat: 'obra', archivo: 'desague-1', texto: 'Reductor de velocidad: excavación' },
-  { cat: 'obra', archivo: 'desague-2', texto: 'Reductor de velocidad: relleno' },
-  { cat: 'arreglos', archivo: 'humedad-antes', texto: 'Pared con humedad', antes: true },
-  { cat: 'soldadura', archivo: 'reja-laser-2', texto: 'Puerta en reja con corte láser' },
-  { cat: 'tanques', archivo: 'tanque-bomba', texto: 'Tanque con bomba sumergible' },
-  { cat: 'mallas', archivo: 'poste-malla-1', texto: 'Dado de concreto para cerca' },
-  { cat: 'soldadura', archivo: 'entrada-rejas', texto: 'Entrada en rejas para conjunto' },
-  { cat: 'obra', archivo: 'caja-inspeccion', texto: 'Arreglo de caja de inspección' },
-  { cat: 'tanques', archivo: 'tanque-elevado', texto: 'Arreglo de tuberías y tanques de suministro' },
-  { cat: 'soldadura', archivo: 'reja-laser-1', texto: 'Detalle de reja con corte láser' },
-  { cat: 'mallas', archivo: 'poste-malla-2', texto: 'Dado de concreto para malla' },
-  { cat: 'soldadura', archivo: 'video-5', texto: 'Estructuras metálicas soldadas' },
-  { cat: 'cubiertas', archivo: 'cubierta-2', texto: 'Impermeabilización de cubierta entre tejas' },
-  { cat: 'mallas', archivo: 'video-2', texto: 'Cerramiento en malla' },
-  { cat: 'obra', archivo: 'video-4', texto: 'Obra en fachada' },
+// Las fotos están en public/fotos. Cada trabajo puede tener una o varias fotos.
+// Para agregar uno, pon las fotos ahí y añade un bloque. Los 8 primeros se ven
+// de entrada; el resto aparece con el botón "Ver todos los trabajos".
+export const trabajos = [
+  { cat: 'soldadura', titulo: 'Puerta en reja con corte láser', fotos: [
+    { archivo: 'reja-laser-2', texto: 'Vista completa' },
+    { archivo: 'reja-laser-1', texto: 'Detalle del diseño' },
+  ] },
+  { cat: 'soldadura', titulo: 'Portón metálico en fabricación', fotos: [{ archivo: 'porton-fabricacion' }] },
+  { cat: 'cubiertas', titulo: 'Impermeabilización junto al muro', fotos: [
+    { archivo: 'cubierta-1', texto: 'En proceso' },
+    { archivo: 'video-1', texto: 'Terminada' },
+  ] },
+  { cat: 'obra', titulo: 'Reductor de velocidad nuevo', fotos: [
+    { archivo: 'desague-antes', texto: 'Demolición' },
+    { archivo: 'desague-1', texto: 'Excavación' },
+    { archivo: 'desague-2', texto: 'Relleno' },
+  ] },
+  { cat: 'soldadura', titulo: 'Entrada en rejas para conjunto', fotos: [{ archivo: 'entrada-rejas' }] },
+  { cat: 'tanques', titulo: 'Arreglo de tuberías y tanques de suministro', fotos: [{ archivo: 'tanque-elevado' }] },
+  { cat: 'mallas', titulo: 'Cerramiento en malla', fotos: [{ archivo: 'video-2' }] },
+  { cat: 'obra', titulo: 'Arreglo de caja de inspección', fotos: [{ archivo: 'caja-inspeccion' }] },
+  { cat: 'soldadura', titulo: 'Estructuras metálicas soldadas', fotos: [{ archivo: 'video-5' }] },
+  { cat: 'cubiertas', titulo: 'Impermeabilización de cubierta entre tejas', fotos: [{ archivo: 'cubierta-2' }] },
+  { cat: 'tanques', titulo: 'Tanque con bomba sumergible', fotos: [{ archivo: 'tanque-bomba' }] },
+  { cat: 'mallas', titulo: 'Dado de concreto para cerca', fotos: [{ archivo: 'poste-malla-1' }] },
+  { cat: 'mallas', titulo: 'Dado de concreto para malla', fotos: [{ archivo: 'poste-malla-2' }] },
+  { cat: 'obra', titulo: 'Obra en fachada', fotos: [{ archivo: 'video-4' }] },
+  { cat: 'arreglos', titulo: 'Pared con humedad', antes: true, fotos: [{ archivo: 'humedad-antes' }] },
 ];
 
 export const municipios = [
