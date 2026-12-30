@@ -58,7 +58,7 @@ export default function Hero() {
                 loading={k === 0 ? 'eager' : 'lazy'}
               />
             ))}
-            <div className="badge" aria-live="polite"><b>Trabajo real</b>{fotosInicio[i].texto}</div>
+            <div className="badge" aria-live="polite"><b>Hecho por nosotros</b>{fotosInicio[i].texto}</div>
             {!pausa && <span key={i} className="prog" aria-hidden="true" />}
           </div>
           <div className="thumbs" role="group" aria-label="Elegir foto">

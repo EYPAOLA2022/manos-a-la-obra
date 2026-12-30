@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { WHATSAPP, LLAMADAS, HORARIO, formatoTel, waUrl } from '../config.js';
+import { WHATSAPP, LLAMADAS, HORARIO, MENSAJE_WA, formatoTel, waUrl } from '../config.js';
 import { tiposTrabajo } from '../data.js';
 
 const IconoWa = () => (<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1f9d55" /><path fill="#fff" d="M12 6.5a5.5 5.5 0 0 0-4.7 8.3L6.5 17.5l2.8-.7A5.5 5.5 0 1 0 12 6.5Z" /></svg>);
@@ -12,7 +12,13 @@ export default function Contact({ trabajo, setTrabajo }) {
   const [municipio, setMunicipio] = useState('');
   const [detalle, setDetalle] = useState('');
 
-  const mensaje = `Hola, soy ${nombre || '(nombre)'}. Necesito: ${trabajo}. Estoy en ${municipio || '(municipio)'}. ${detalle}`.trim();
+  // Arma el mensaje solo con lo que la persona llenó
+  const mensaje = [
+    nombre.trim() ? `Hola, soy ${nombre.trim()}.` : 'Hola.',
+    `Necesito: ${trabajo}.`,
+    municipio.trim() && `Estoy en ${municipio.trim()}.`,
+    detalle.trim(),
+  ].filter(Boolean).join(' ');
 
   return (
     <section className="band alt" id="contacto">
@@ -22,7 +28,7 @@ export default function Contact({ trabajo, setTrabajo }) {
           <h2>¿Tienes algo para arreglar?</h2>
           <p>Cuéntanos qué necesitas. Si puedes, manda una foto por WhatsApp: así el diagnóstico es más rápido.</p>
           <div className="cards">
-            <div className="cc"><IconoWa /><b>WhatsApp</b><div>{formatoTel(WHATSAPP)}</div></div>
+            <a className="cc link" href={waUrl(MENSAJE_WA)} target="_blank" rel="noopener noreferrer"><IconoWa /><b>WhatsApp</b><div>{formatoTel(WHATSAPP)}</div></a>
             {LLAMADAS && <div className="cc"><IconoTel /><b>Llamadas</b><div><a href={`tel:+${LLAMADAS}`}>{formatoTel(LLAMADAS)}</a></div></div>}
             <div className="cc"><IconoZona /><b>Zona</b><div>Bogotá y Cundinamarca</div></div>
             {HORARIO && <div className="cc"><IconoReloj /><b>Horario</b><div>{HORARIO}</div></div>}

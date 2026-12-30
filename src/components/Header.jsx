@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { NOMBRE, APELLIDO, SERVICIOS_TEXTO, WHATSAPP, HORARIO, formatoTel } from '../config.js';
 import { Logo } from './Icons.jsx';
 
@@ -14,7 +15,29 @@ export function Marca() {
   );
 }
 
+const SECCIONES = [
+  ['servicios', 'Servicios'],
+  ['trabajos', 'Trabajos'],
+  ['zona', 'Zona'],
+  ['preguntas', 'Preguntas'],
+];
+
 export default function Header() {
+  const [activa, setActiva] = useState('');
+
+  // Marca en el menú la sección que se está viendo
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entradas) => {
+      entradas.forEach((e) => { if (e.isIntersecting) setActiva(e.target.id); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['inicio', ...SECCIONES.map((s) => s[0]), 'contacto'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+    return () => io.disconnect();
+  }, []);
+
   return (
     <>
       <div className="top">
@@ -32,10 +55,9 @@ export default function Header() {
             <Marca />
           </a>
           <nav aria-label="Menú">
-            <a href="#servicios">Servicios</a>
-            <a href="#trabajos">Trabajos</a>
-            <a href="#zona">Zona</a>
-            <a href="#preguntas">Preguntas</a>
+            {SECCIONES.map(([id, nombre]) => (
+              <a key={id} href={`#${id}`} aria-current={activa === id ? 'true' : undefined}>{nombre}</a>
+            ))}
           </nav>
           <a className="btn amb" href="#contacto">Cotizar</a>
         </div>

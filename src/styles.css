@@ -191,5 +191,14 @@ footer .logo b{color:#fff;font-size:22px;letter-spacing:0;margin:0}
 
 .float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .float svg{width:32px;height:32px}
+.globo{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 72px);z-index:30;display:flex;align-items:flex-start;gap:4px;background:#fff;color:var(--ink);border-radius:16px 16px 4px 16px;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:12px 8px 12px 16px;max-width:250px;animation:subir .4s ease}
+.globo a{text-decoration:none;font-size:14px;line-height:1.35}
+.globo b{display:block;font-size:15px;color:var(--acc)}
+.globo button{flex:none;width:32px;height:32px;margin:-6px -2px 0 0;border:0;background:none;color:var(--soft);font-size:15px;cursor:pointer;border-radius:8px}
+.globo button:hover{background:#eee}
+header nav a[aria-current]{opacity:1;color:#E65416}
+.cc.link{display:block;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.cc.link:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(30,32,36,.12)}
+.cards > :last-child:nth-child(odd){grid-column:1/-1}
 .float[aria-disabled=true]{background:#7c7c7c}
 .hidden{display:none}
