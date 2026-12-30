@@ -23,10 +23,10 @@ export default function Hero() {
       <div className="wrap">
         <div className="txt">
           <div className="tag" style={{ color: '#E65416' }}>Maestro a domicilio en Bogotá y Cundinamarca</div>
-          <h1>Soldadura, marcos y arreglos para tu casa, bien hechos y con garantía</h1>
+          <h1>Ornamentación, soldadura y arreglos para tu casa, bien hechos y con garantía</h1>
           <p className="lead">
-            Rejas, portones, marcos, impermeabilización, obra civil, tanques y arreglos varios. Un solo maestro de confianza
-            para todo lo que tu casa necesita.
+            Hacemos todo lo relacionado con ornamentación: puertas, ventanas, rejas, portones y todo tipo
+            de estructuras en metal. También impermeabilización, obra civil, tanques y arreglos varios.
           </p>
           <div className="acts">
             <a className="btn wa" href={waUrl(MENSAJE_WA)} target="_blank" rel="noopener noreferrer">
