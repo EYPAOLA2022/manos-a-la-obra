@@ -5,6 +5,7 @@ import Services, { Strip } from './components/Services.jsx';
 import Why from './components/Why.jsx';
 import Gallery from './components/Gallery.jsx';
 import Zone from './components/Zone.jsx';
+import Cta from './components/Cta.jsx';
 import Faq from './components/Faq.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
@@ -36,6 +37,7 @@ export default function App() {
         <Services onCotizar={(n) => setTrabajo(tiposTrabajo[n])} />
         <Why />
         <Gallery />
+        <Cta />
         <Zone />
         <Faq />
         <Contact trabajo={trabajo} setTrabajo={setTrabajo} />

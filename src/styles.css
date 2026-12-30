@@ -54,10 +54,19 @@ header .btn{min-height:44px;padding:0 18px}
 .pills div{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.35}
 .pills svg{width:20px;height:20px;flex:none;margin-top:1px}
 .scene{position:relative}
-.heroimg{display:block;width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.45);border:6px solid rgba(216,214,201,.12)}
+.slides{position:relative;aspect-ratio:4/3.3;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.45);outline:6px solid rgba(216,214,201,.12);background:#26282c}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s ease,transform 6s ease-out}
+.slides img.on{opacity:1;transform:scale(1)}
+.slides .prog{position:absolute;left:0;top:0;height:4px;width:100%;background:var(--amb);transform-origin:left;animation:prog 5s linear forwards}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;background:none;aspect-ratio:4/3;opacity:.55;transition:opacity .2s,border-color .2s,transform .2s}
+.thumbs button:hover{opacity:.9;transform:translateY(-2px)}
+.thumbs button[aria-pressed=true]{opacity:1;border-color:var(--amb)}
+.thumbs img{display:block;width:100%;height:100%;object-fit:cover}
 .scene .badge{position:absolute;left:4%;bottom:6%;background:#fff;color:var(--noche);border-radius:16px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:14px;max-width:230px}
 .scene .badge b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:18px;color:#E65416}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.pills{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);row-gap:0}.pills{grid-template-columns:minmax(0,1fr)}.hero .txt{display:contents}.scene{order:1;margin:0 0 24px}.pills{order:2}.hero .acts{margin:22px 0 26px}}
 
 /* franja de servicios rápidos */
 .strip{background:var(--amb);color:#1f2023}
@@ -114,6 +123,13 @@ dialog .bar{display:flex;gap:10px;align-items:center;justify-content:space-betwe
 dialog .bar p{margin:0;font-weight:600}
 dialog button{min-width:44px;min-height:44px;border-radius:12px;border:0;background:#fff;color:#1f2023;font:700 18px Barlow,sans-serif;cursor:pointer}
 .photo{width:100%;border-radius:28px;display:block;aspect-ratio:4/3.2;object-fit:cover;box-shadow:0 20px 44px rgba(30,32,36,.22)}
+
+/* invitación a escribir */
+.cta{background:var(--amb);color:#1f2023;padding:clamp(36px,5vw,56px) max(5vw,16px)}
+.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+.cta h2{color:#1f2023;margin-bottom:.2em}
+.cta p{margin:0;font-size:18px;font-weight:500}
+.cta .btn{min-height:56px;padding:0 28px;font-size:17px}
 
 /* zona */
 .zona{background:linear-gradient(135deg,var(--vinof),var(--noche));color:#fff}

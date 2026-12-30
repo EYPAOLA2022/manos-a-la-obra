@@ -23,6 +23,15 @@ export const puntosInicio = [
   'Pago en efectivo o transferencia',
 ];
 
+// Fotos que van pasando en el inicio, en este orden
+export const fotosInicio = [
+  { archivo: 'entrada-rejas', texto: 'Entrada en rejas para conjunto' },
+  { archivo: 'reja-laser-3', texto: 'Puerta en reja con corte láser' },
+  { archivo: 'porton-fabricacion', texto: 'Portón metálico en fabricación' },
+  { archivo: 'cubierta-2', texto: 'Impermeabilización de cubierta' },
+  { archivo: 'desague-2', texto: 'Reductor de velocidad nuevo' },
+];
+
 export const categorias = [
   { id: 'todos', nombre: 'Todos' },
   { id: 'soldadura', nombre: 'Soldadura y rejas' },
