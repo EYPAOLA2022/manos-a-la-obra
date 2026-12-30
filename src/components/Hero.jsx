@@ -8,9 +8,9 @@ export default function Hero() {
       <div className="wrap">
         <div>
           <div className="tag" style={{ color: '#E65416' }}>Maestro a domicilio en Bogotá y Cundinamarca</div>
-          <h1>Marcos, soldadura y arreglos para tu casa, bien hechos y con garantía</h1>
+          <h1>Soldadura, marcos y arreglos para tu casa, bien hechos y con garantía</h1>
           <p className="lead">
-            Puertas, ventanas, rejas, portones, arreglos varios y poda. Un solo maestro de confianza
+            Rejas, portones, marcos, impermeabilización, obra civil, tanques y arreglos varios. Un solo maestro de confianza
             para todo lo que tu casa necesita.
           </p>
           <div className="acts">

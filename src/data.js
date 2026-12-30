@@ -1,11 +1,12 @@
 // Contenido de la página: servicios, fotos, zona y preguntas.
 
 export const servicios = [
-  { icono: 'marco', titulo: 'Marcos de puertas', texto: 'Instalación y arreglo de marcos para puertas de casa.', lista: ['Marcos nuevos e instalación', 'Cambio o reparación de marcos', 'Ajuste de puertas que no cierran'] },
-  { icono: 'ventana', titulo: 'Marcos de ventanas', texto: 'Marcos firmes y bien ajustados para tus ventanas.', lista: ['Marcos para ventanas', 'Reparación y ajuste', 'Cambio de marcos dañados'] },
-  { icono: 'soldar', titulo: 'Soldadura', texto: 'Trabajos en metal hechos en tu casa o a la medida.', lista: ['Rejas y protectores', 'Portones y puertas metálicas', 'Estructuras y reparaciones'] },
-  { icono: 'arreglo', titulo: 'Arreglos varios', texto: 'Esos arreglos de la casa que llevas tiempo aplazando.', lista: ['Arreglos generales del hogar', 'Reparaciones pequeñas', 'Mantenimiento'] },
-  { icono: 'poda', titulo: 'Poda y jardín', texto: 'Árboles y arbustos en orden y sin riesgos.', lista: ['Poda de árboles y arbustos', 'Mantenimiento de jardín', 'Retiro de ramas'] },
+  { icono: 'soldar', titulo: 'Soldadura y rejas', texto: 'Rejas, puertas y portones metálicos hechos a la medida.', lista: ['Rejas y puertas con corte láser', 'Portones y entradas para conjuntos', 'Estructuras metálicas'] },
+  { icono: 'marco', titulo: 'Marcos de puertas y ventanas', texto: 'Marcos firmes y bien ajustados para tu casa.', lista: ['Marcos nuevos e instalación', 'Cambio o reparación de marcos', 'Ajuste de puertas y ventanas que no cierran'] },
+  { icono: 'techo', titulo: 'Impermeabilización y cubiertas', texto: 'Techos y muros sin goteras ni humedad.', lista: ['Impermeabilización de techos', 'Sellado entre tejas y junto a muros', 'Arreglo de humedad en paredes'] },
+  { icono: 'obra', titulo: 'Obra civil', texto: 'Trabajos en concreto para tu casa o tu conjunto.', lista: ['Reductores de velocidad', 'Cajas de inspección y desagües', 'Dados de concreto para mallas y cercas'] },
+  { icono: 'tanque', titulo: 'Tanques y tuberías', texto: 'Agua bien almacenada y sin fugas.', lista: ['Arreglo de tanques de suministro', 'Tuberías y conexiones', 'Instalación de bombas sumergibles'] },
+  { icono: 'arreglo', titulo: 'Arreglos varios y poda', texto: 'Esos arreglos de la casa que llevas tiempo aplazando.', lista: ['Arreglos generales del hogar', 'Mantenimiento', 'Poda de árboles y arbustos'] },
 ];
 
 export const ventajas = [
@@ -80,4 +81,5 @@ export const preguntas = [
   { p: '¿En qué zonas atienden?', r: 'En Bogotá y en Cundinamarca, especialmente Cota, Chía, Zipaquirá, Tocancipá y sus alrededores.' },
 ];
 
-export const tiposTrabajo = ['Marco de puerta', 'Marco de ventana', 'Soldadura, reja o portón', 'Arreglo en casa', 'Poda o jardín', 'Impermeabilización', 'Tanques o tuberías', 'Otro'];
+// El orden de los 6 primeros sigue el de las tarjetas de servicios
+export const tiposTrabajo = ['Soldadura, reja o portón', 'Marco de puerta o ventana', 'Impermeabilización', 'Obra civil', 'Tanques o tuberías', 'Arreglo en casa o poda', 'Otro'];

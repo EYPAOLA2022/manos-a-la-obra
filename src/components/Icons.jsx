@@ -62,6 +62,12 @@ export function ServiceIcon({ name }) {
       return (<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35V12M35 35V12M5 15H35M5 26H35M13 15V35M21 15V35M29 15V35" stroke="#2f3238" strokeWidth="2.8" fill="none" /><g stroke="#E65416" strokeWidth="2.4" strokeLinecap="round"><path d="M21 26l-6-6M21 26l7-5M21 26l-1-8" /></g></svg>);
     case 'arreglo':
       return (<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 31l13-13" stroke="#E65416" strokeWidth="5" strokeLinecap="round" /><circle cx="26" cy="14" r="7.5" fill="none" stroke="#E65416" strokeWidth="4" /><circle cx="26" cy="14" r="2.5" fill="#E65416" /></svg>);
+    case 'techo':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 21L20 7l17 14" fill="none" stroke="#2f3238" strokeWidth="3.2" strokeLinejoin="round" /><path d="M8 19v16h24V19" fill="none" stroke="#2f3238" strokeWidth="2.6" /><path d="M20 15c-3 4-4.5 6.5-4.5 8.5a4.5 4.5 0 0 0 9 0c0-2-1.5-4.5-4.5-8.5Z" fill="#E65416" /></svg>);
+    case 'obra':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#E65416"><rect x="4" y="26" width="15" height="8" rx="1" /><rect x="21" y="26" width="15" height="8" rx="1" /><rect x="12" y="16" width="16" height="8" rx="1" /></g><path d="M24 4l8 8M30 4l-6 6" stroke="#2f3238" strokeWidth="2.6" strokeLinecap="round" /></svg>);
+    case 'tanque':
+      return (<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="5" width="20" height="24" rx="4" fill="#E65416" /><path d="M8 12h20" stroke="#fff" strokeWidth="2" /><path d="M28 22h6v13M18 29v6" stroke="#2f3238" strokeWidth="3" fill="none" strokeLinecap="round" /></svg>);
     case 'poda':
       return (<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="20" width="4" height="17" fill="#6f4a2d" /><circle cx="20" cy="16" r="12" fill="#4f8a3c" /><circle cx="15" cy="12" r="5" fill="#6aa94f" /></svg>);
     default:

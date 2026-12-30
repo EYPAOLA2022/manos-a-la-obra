@@ -10,8 +10,6 @@ import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import { tiposTrabajo } from './data.js';
 
-// Relación entre cada tarjeta de servicio y la opción del formulario
-const servicioATrabajo = ['Marco de puerta', 'Marco de ventana', 'Soldadura, reja o portón', 'Arreglo en casa', 'Poda o jardín'];
 
 export default function App() {
   const [trabajo, setTrabajo] = useState(tiposTrabajo[0]);
@@ -35,7 +33,7 @@ export default function App() {
       <main>
         <Hero />
         <Strip />
-        <Services onCotizar={(n) => setTrabajo(servicioATrabajo[n])} />
+        <Services onCotizar={(n) => setTrabajo(tiposTrabajo[n])} />
         <Why />
         <Gallery />
         <Zone />

@@ -5,7 +5,7 @@ export const WHATSAPP = '573227335658'; // solo números, con el 57 de Colombia
 export const LLAMADAS = ''; // ej. '573001234567'. Si queda vacío, no se muestra
 export const HORARIO = 'Lunes a domingo, de 10 a. m. a 8 p. m.'; // ej. 'Lunes a sábado, 7 a. m. a 5 p. m.'. Si queda vacío, no se muestra
 
-export const SERVICIOS_TEXTO = 'Marcos · Soldadura · Arreglos · Poda';
+export const SERVICIOS_TEXTO = 'Soldadura · Marcos · Obra · Arreglos';
 
 export const waUrl = (texto) =>
   `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;

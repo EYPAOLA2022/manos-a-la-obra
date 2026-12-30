@@ -30,7 +30,7 @@ export default function Services({ onCotizar }) {
             <div className="tag">Nuestros servicios</div>
             <h2>Todo lo que tu casa necesita, en un solo lugar</h2>
           </div>
-          <p>Trabajos a domicilio en metal, madera y jardín, con diagnóstico previo y garantía.</p>
+          <p>Trabajos a domicilio en metal, concreto, techos y agua, con diagnóstico previo y garantía.</p>
         </div>
         <div className="svcs">
           {servicios.map((s, n) => (

@@ -70,7 +70,7 @@ header .btn{min-height:44px;padding:0 18px}
 /* servicios */
 .head{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:flex-end;justify-content:space-between;margin-bottom:30px}
 .head p{color:var(--soft);margin:0}
-.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
 .svc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .svc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(30,32,36,.14)}
 .svc .n{position:absolute;right:18px;top:10px;font:800 56px "Barlow Condensed",sans-serif;color:var(--line)}
