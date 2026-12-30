@@ -3,7 +3,7 @@ export const NOMBRE = 'Manos a la Obra';
 export const APELLIDO = ''; // ej. 'Zamudio': aparece en naranja bajo el nombre
 export const WHATSAPP = '573227335658'; // solo números, con el 57 de Colombia
 export const LLAMADAS = ''; // ej. '573001234567'. Si queda vacío, no se muestra
-export const HORARIO = ''; // ej. 'Lunes a sábado, 7 a. m. a 5 p. m.'. Si queda vacío, no se muestra
+export const HORARIO = 'Lunes a domingo, de 10 a. m. a 8 p. m.'; // ej. 'Lunes a sábado, 7 a. m. a 5 p. m.'. Si queda vacío, no se muestra
 
 export const SERVICIOS_TEXTO = 'Marcos · Soldadura · Arreglos · Poda';
 
